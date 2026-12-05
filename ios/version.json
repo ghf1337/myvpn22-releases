@@ -1,8 +1,8 @@
 {
-  "version": "0.8.2",
-  "notes": "Подключение по ссылке MyVPN22 без входа. Российские домены и локальные сети идут напрямую с устройства.",
-  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.2/MyVPN22-0.8.2.ipa",
-  "size": 15754112,
-  "sha256": "8956dfbf326d3c0c042c05423af118f9e1fb3a92c4a04e1c4932f9eea300d66d",
-  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.2.plist"
+  "version": "0.8.3",
+  "notes": "Интерактивный глобус на главной. Автовыбор пробует запасные серверы, если текущий не удаётся восстановить.",
+  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.3/MyVPN22-0.8.3.ipa",
+  "size": 15774439,
+  "sha256": "502ee88eb0369c7d97e41e1f25e88d60dd22efd1b9b1c4e5c5eb641f05e9d3b8",
+  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.3.plist"
 }

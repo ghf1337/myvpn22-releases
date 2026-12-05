@@ -10,18 +10,18 @@
       "subtitle": "VPN только для подписки MyVPN22",
       "localizedDescription": "Подключение по ссылке подписки MyVPN22, выбор страны и прямой доступ к российским сайтам.",
       "iconURL": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/icon.png",
-      "version": "0.8.2",
-      "versionDate": "2026-11-23",
-      "versionDescription": "Подключение по ссылке MyVPN22 без входа. Российские домены и локальные сети идут напрямую с устройства.",
-      "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.2/MyVPN22-0.8.2.ipa",
-      "size": 15754112,
+      "version": "0.8.3",
+      "versionDate": "2026-12-05",
+      "versionDescription": "Интерактивный глобус на главной. Автовыбор пробует запасные серверы, если текущий не удаётся восстановить.",
+      "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.3/MyVPN22-0.8.3.ipa",
+      "size": 15774439,
       "versions": [
         {
-          "version": "0.8.2",
-          "date": "2026-11-23",
-          "localizedDescription": "Подключение по ссылке MyVPN22 без входа. Российские домены и локальные сети идут напрямую с устройства.",
-          "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.2/MyVPN22-0.8.2.ipa",
-          "size": 15754112
+          "version": "0.8.3",
+          "date": "2026-12-05",
+          "localizedDescription": "Интерактивный глобус на главной. Автовыбор пробует запасные серверы, если текущий не удаётся восстановить.",
+          "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.3/MyVPN22-0.8.3.ipa",
+          "size": 15774439
         }
       ]
     }
