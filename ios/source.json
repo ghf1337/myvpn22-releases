@@ -10,18 +10,18 @@
       "subtitle": "VPN только для подписки MyVPN22",
       "localizedDescription": "Подключение по ссылке подписки MyVPN22, выбор страны и прямой доступ к российским сайтам.",
       "iconURL": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/icon.png",
-      "version": "0.8.5",
+      "version": "0.8.6",
       "versionDate": "2026-12-06",
-      "versionDescription": "В iOS добавлен sing-box 1.14.4. Цепочка VPN: Packet Tunnel, HEV, sing-box и Xray. Совместимость с профилями подписки и правила прямой маршрутизации обеспечивает Xray.",
-      "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.5/MyVPN22-0.8.5.ipa",
-      "size": 18147765,
+      "versionDescription": "В Packet Tunnel вместо HEV используется Rust-библиотека tun2proxy 0.8.7. Она передаёт трафик через sing-box 1.14.4 и Xray. Профили подписок и маршрутизацию по-прежнему обрабатывает Xray.",
+      "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.6/MyVPN22-0.8.6.ipa",
+      "size": 19815127,
       "versions": [
         {
-          "version": "0.8.5",
+          "version": "0.8.6",
           "date": "2026-12-06",
-          "localizedDescription": "В iOS добавлен sing-box 1.14.4. Цепочка VPN: Packet Tunnel, HEV, sing-box и Xray. Совместимость с профилями подписки и правила прямой маршрутизации обеспечивает Xray.",
-          "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.5/MyVPN22-0.8.5.ipa",
-          "size": 18147765
+          "localizedDescription": "В Packet Tunnel вместо HEV используется Rust-библиотека tun2proxy 0.8.7. Она передаёт трафик через sing-box 1.14.4 и Xray. Профили подписок и маршрутизацию по-прежнему обрабатывает Xray.",
+          "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.6/MyVPN22-0.8.6.ipa",
+          "size": 19815127
         }
       ]
     }

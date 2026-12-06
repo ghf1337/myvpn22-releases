@@ -1,8 +1,8 @@
 {
-  "version": "0.8.5",
-  "notes": "В iOS добавлен sing-box 1.14.4. Цепочка VPN: Packet Tunnel, HEV, sing-box и Xray. Совместимость с профилями подписки и правила прямой маршрутизации обеспечивает Xray.",
-  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.5/MyVPN22-0.8.5.ipa",
-  "size": 18147765,
-  "sha256": "923ebbb48cdd48e856f43018a7674b9df215db2958ea735c925cac740645aa75",
-  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.5.plist"
+  "version": "0.8.6",
+  "notes": "В Packet Tunnel вместо HEV используется Rust-библиотека tun2proxy 0.8.7. Она передаёт трафик через sing-box 1.14.4 и Xray. Профили подписок и маршрутизацию по-прежнему обрабатывает Xray.",
+  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.6/MyVPN22-0.8.6.ipa",
+  "size": 19815127,
+  "sha256": "4a75dd4f3d46e641a516e3348f9fbbab4b602f7cb53bcb4699ed3ba3fcd92446",
+  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.6.plist"
 }
