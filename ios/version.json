@@ -1,8 +1,8 @@
 {
-  "version": "0.8.3",
-  "notes": "Интерактивный глобус на главной. Автовыбор пробует запасные серверы, если текущий не удаётся восстановить.",
-  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.3/MyVPN22-0.8.3.ipa",
-  "size": 15774439,
-  "sha256": "502ee88eb0369c7d97e41e1f25e88d60dd22efd1b9b1c4e5c5eb641f05e9d3b8",
-  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.3.plist"
+  "version": "0.8.4",
+  "notes": "Подписка по ссылке восстанавливается после запуска без входа в кабинет. При разблокировке приложение повторяет чтение сохранённой подписки. Исправлена обработка временной недоступности идентификатора устройства.",
+  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.4/MyVPN22-0.8.4.ipa",
+  "size": 15781073,
+  "sha256": "d1ccb1f29a9dee7561a9bb9304131c310a539d56f8bb9bc77d34df255aeba90b",
+  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.4.plist"
 }

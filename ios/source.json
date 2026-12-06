@@ -10,18 +10,18 @@
       "subtitle": "VPN только для подписки MyVPN22",
       "localizedDescription": "Подключение по ссылке подписки MyVPN22, выбор страны и прямой доступ к российским сайтам.",
       "iconURL": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/icon.png",
-      "version": "0.8.3",
-      "versionDate": "2026-12-05",
-      "versionDescription": "Интерактивный глобус на главной. Автовыбор пробует запасные серверы, если текущий не удаётся восстановить.",
-      "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.3/MyVPN22-0.8.3.ipa",
-      "size": 15774439,
+      "version": "0.8.4",
+      "versionDate": "2026-12-06",
+      "versionDescription": "Подписка по ссылке восстанавливается после запуска без входа в кабинет. При разблокировке приложение повторяет чтение сохранённой подписки. Исправлена обработка временной недоступности идентификатора устройства.",
+      "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.4/MyVPN22-0.8.4.ipa",
+      "size": 15781073,
       "versions": [
         {
-          "version": "0.8.3",
-          "date": "2026-12-05",
-          "localizedDescription": "Интерактивный глобус на главной. Автовыбор пробует запасные серверы, если текущий не удаётся восстановить.",
-          "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.3/MyVPN22-0.8.3.ipa",
-          "size": 15774439
+          "version": "0.8.4",
+          "date": "2026-12-06",
+          "localizedDescription": "Подписка по ссылке восстанавливается после запуска без входа в кабинет. При разблокировке приложение повторяет чтение сохранённой подписки. Исправлена обработка временной недоступности идентификатора устройства.",
+          "downloadURL": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.4/MyVPN22-0.8.4.ipa",
+          "size": 15781073
         }
       ]
     }
