@@ -1,8 +1,8 @@
 {
-  "version": "0.8.4",
-  "notes": "Подписка по ссылке восстанавливается после запуска без входа в кабинет. При разблокировке приложение повторяет чтение сохранённой подписки. Исправлена обработка временной недоступности идентификатора устройства.",
-  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.4/MyVPN22-0.8.4.ipa",
-  "size": 15781073,
-  "sha256": "d1ccb1f29a9dee7561a9bb9304131c310a539d56f8bb9bc77d34df255aeba90b",
-  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.4.plist"
+  "version": "0.8.5",
+  "notes": "В iOS добавлен sing-box 1.14.4. Цепочка VPN: Packet Tunnel, HEV, sing-box и Xray. Совместимость с профилями подписки и правила прямой маршрутизации обеспечивает Xray.",
+  "url": "https://github.com/ghf1337/myvpn22-releases/releases/download/ios-v0.8.5/MyVPN22-0.8.5.ipa",
+  "size": 18147765,
+  "sha256": "923ebbb48cdd48e856f43018a7674b9df215db2958ea735c925cac740645aa75",
+  "manifest": "https://raw.githubusercontent.com/ghf1337/myvpn22-releases/main/ios/manifest-0.8.5.plist"
 }
